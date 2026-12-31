@@ -1,0 +1,55 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:wither_skeleton": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1674,
+      "minecraft:walk_one_cm": 3942,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 2,
+      "minecraft:walk_under_water_one_cm": 3766,
+      "minecraft:damage_taken": 20,
+      "minecraft:damage_dealt": 8527,
+      "minecraft:play_time": 14666,
+      "minecraft:jump": 110,
+      "minecraft:time_since_death": 1653,
+      "minecraft:drop": 3,
+      "minecraft:open_enderchest": 3,
+      "minecraft:open_barrel": 1,
+      "minecraft:sprint_one_cm": 9126,
+      "minecraft:open_chest": 4,
+      "minecraft:fall_one_cm": 1263,
+      "minecraft:swim_one_cm": 641,
+      "minecraft:total_world_time": 14666,
+      "minecraft:fly_one_cm": 69132,
+      "minecraft:walk_on_water_one_cm": 1209,
+      "minecraft:sneak_time": 52,
+      "minecraft:deaths": 2
+    },
+    "minecraft:picked_up": {
+      "minecraft:diamond_chestplate": 1,
+      "minecraft:coal": 2,
+      "minecraft:mace": 1,
+      "minecraft:bone": 9,
+      "minecraft:kelp": 3,
+      "minecraft:netherite_sword": 1
+    },
+    "minecraft:used": {
+      "minecraft:bamboo_chest_raft": 1,
+      "minecraft:ender_chest": 1,
+      "minecraft:flint_and_steel": 1,
+      "minecraft:chest": 1,
+      "minecraft:netherite_sword": 4,
+      "minecraft:barrel": 1,
+      "minecraft:copper_chest": 1,
+      "minecraft:mace": 90,
+      "minecraft:obsidian": 17
+    },
+    "minecraft:dropped": {
+      "minecraft:filled_map": 1,
+      "minecraft:bone": 2
+    }
+  },
+  "DataVersion": 4790
+}

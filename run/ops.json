@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "f160f8fd-a476-4e34-999f-5eed973668a3",
+    "name": "Zyumie",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "e55260d9-5b27-4587-9a08-d04162fd03ea",
+    "name": "Hasumaki",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]

@@ -59,14 +59,14 @@ public class VersionManager implements Listener {
 
                 if (!current.equals(latestVersion)) {
                     plugin.getLogger().warning(
-                            "Nouvelle version disponible : " + latestVersion +
+                            "[GuardianOfNether] Nouvelle version disponible : " + latestVersion +
                                     " (actuelle : " + current + ") — " + MODRINTH_URL);
                 } else {
-                    plugin.getLogger().info("Vous utilisez la dernière version (" + current + ") !");
+                    plugin.getLogger().info("[GuardianOfNether] Vous utilisez la dernière version (" + current + ") !");
                 }
 
             } catch (Exception e) {
-                plugin.getLogger().info("Impossible de vérifier les mises à jour : " + e.getMessage());
+                plugin.getLogger().info("[GuardianOfNether] Impossible de vérifier les mises à jour : " + e.getMessage());
             }
         });
     }
@@ -93,3 +93,4 @@ public class VersionManager implements Listener {
                 )), 20L);
     }
 }
+
